@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+opencv-python
+torch
+torchvision
+ultralytics
+huggingface-hub
+python-multipart
+psutil

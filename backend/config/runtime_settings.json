@@ -1,0 +1,71 @@
+{
+  "detection": {
+    "minimum_vehicle_area": 20000,
+    "reject_static_suspect_tracks": true,
+    "require_confirmed_tracks": true,
+    "vehicle_confidence": 0.4,
+    "vehicle_image_size": 640,
+    "vehicle_iou": 0.5
+  },
+  "evidence": {
+    "enabled": true,
+    "image_extension": ".jpg",
+    "jpeg_quality": 92,
+    "save_annotated_frame": true,
+    "save_plate_crop": true,
+    "save_raw_frame": true,
+    "save_vehicle_crop": true
+  },
+  "live_source": {
+    "automatic_reconnect": true,
+    "initial_reconnect_delay_seconds": 1.0,
+    "maximum_reconnect_attempts": 0,
+    "maximum_reconnect_delay_seconds": 15.0,
+    "reconnect_backoff_multiplier": 1.8
+  },
+  "ocr": {
+    "early_stop_confidence": 0.88,
+    "early_stop_minimum_length": 8,
+    "maximum_text_length": 15,
+    "minimum_confidence": 0.1,
+    "minimum_text_length": 3
+  },
+  "plate_detection": {
+    "maximum_candidates_per_vehicle": 3,
+    "plate_confidence": 0.2,
+    "plate_image_size": 960,
+    "plate_iou": 0.45
+  },
+  "playback": {
+    "default_speed": 1.0,
+    "pause_on_end": true,
+    "restart_resets_recognition": true,
+    "seek_resets_recognition": true
+  },
+  "recognition": {
+    "completion_consensus_confidence": 0.6,
+    "completion_minimum_best_ocr_confidence": 0.35,
+    "fuzzy_similarity_threshold": 0.78,
+    "maximum_attempts_per_track": 12,
+    "minimum_consensus_votes": 2,
+    "recognition_interval_frames": 10
+  },
+  "roi": {
+    "draw_roi": true,
+    "draw_roi_overlay": false,
+    "enabled": true,
+    "use_roi_mask": true
+  },
+  "streaming": {
+    "jpeg_quality": 80,
+    "snapshot_extension": ".jpg",
+    "stream_fps_limit": 20.0
+  },
+  "tracking": {
+    "confirmation_observations": 5,
+    "suppress_static_tracks": false,
+    "suppress_unconfirmed_tracks": false,
+    "track_exit_timeout_frames": 90,
+    "tracker_config": "bytetrack.yaml"
+  }
+}

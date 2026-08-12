@@ -1,0 +1,136 @@
+.roi-editor-shell {
+  min-height: 100%;
+}
+
+.roi-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.roi-toolbar .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.roi-zoom {
+  min-width: 48px;
+  color: var(--muted);
+  text-align: center;
+  font-size: 12px;
+}
+
+.roi-help,
+.roi-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.roi-help {
+  margin: 8px 0 12px;
+}
+
+.roi-footer {
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.roi-canvas-viewport {
+  overflow: auto;
+  max-height: 72vh;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #010203;
+}
+
+.roi-canvas {
+  position: relative;
+  width: 100%;
+  min-width: 680px;
+  transform-origin: top left;
+  background: #010203;
+  user-select: none;
+  touch-action: none;
+}
+
+.roi-canvas img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+}
+
+.roi-canvas svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+}
+
+.roi-vertex {
+  fill: #ffffff;
+  stroke: #16a34a;
+  stroke-width: 3px;
+  vector-effect: non-scaling-stroke;
+  cursor: grab;
+}
+
+.roi-vertex:active {
+  cursor: grabbing;
+}
+
+.roi-vertex.selected {
+  fill: #facc15;
+  stroke: #ffffff;
+}
+
+.roi-vertex-label {
+  fill: #ffffff;
+  font-size: 18px;
+  font-weight: 800;
+  paint-order: stroke;
+  stroke: #020304;
+  stroke-width: 4px;
+  pointer-events: none;
+}
+
+.roi-success {
+  margin-bottom: 12px;
+  padding: 11px 14px;
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  border-radius: 10px;
+  background: rgba(34, 197, 94, 0.1);
+  color: #86efac;
+}
+
+.roi-valid {
+  color: #4ade80;
+}
+
+.roi-invalid {
+  color: #f87171;
+}
+
+:fullscreen .roi-editor-shell {
+  overflow: auto;
+  padding: 18px;
+  background: var(--bg);
+}
+
+@media (max-width: 850px) {
+  .roi-canvas {
+    min-width: 600px;
+  }
+
+  .roi-footer {
+    justify-content: flex-start;
+  }
+}

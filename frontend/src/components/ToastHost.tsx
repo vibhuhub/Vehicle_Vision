@@ -1,0 +1,1 @@
+import{useToastStore}from"../stores/toastStore";export function ToastHost(){const t=useToastStore(s=>s.toasts);const remove=useToastStore(s=>s.remove);return <div className="toast-host">{t.map(x=><button key={x.id} onClick={()=>remove(x.id)} className={`toast toast-${x.tone}`}>{x.text}</button>)}</div>}

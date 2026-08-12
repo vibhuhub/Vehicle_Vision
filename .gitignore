@@ -1,0 +1,32 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+
+# Environment / secrets
+backend/.env
+frontend/.env
+frontend/.env.*
+
+# Python models
+backend/**/*.pt
+backend/**/*.pth
+
+# Runtime data
+backend/inputs/
+backend/database/
+backend/logs/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Local Node installation
+node-v24.18.1-win-x64/
+
+# Other local files
+*.mp4
+
+# Don't upload this old/simple frontend
+VehicleVision_simple_frontend/

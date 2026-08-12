@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.pt
+*.pth
+
+# Runtime data
+inputs/*.mp4
+inputs/uploads/
+database/*.db
+logs/
